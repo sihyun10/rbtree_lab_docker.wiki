@@ -76,7 +76,7 @@ int y; // ➔ .bss에 저장됨
 const char* msg = "Hello"; // ➔ .rodata에 저장됨
 ```
 
-Q. 왜 `const char* msg = "Hello";` 얘는 .rodata에 저장될까?  
+🧐 왜 `const char* msg = "Hello";` 얘는 .rodata에 저장될까?  
 
 "Hello"는 문자열 상수다.  
 C언어에서 문자열 리터럴("...")은 **읽기 전용 데이터**로 처리된다.  
