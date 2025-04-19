@@ -1,4 +1,4 @@
-### 7.4 심볼과 심볼 테이블 (Symbols, Symbol Tables)  
+### 7.5 심볼과 심볼 테이블 (Symbols, Symbol Tables)  
 
 ### 심볼이란?  
 프로그램 안의 이름 붙은 무언가다.  
