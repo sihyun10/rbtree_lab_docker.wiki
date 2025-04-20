@@ -9,4 +9,4 @@
 ## Red-Black Tree  
 
 * [Red‐Black Tree란?](https://github.com/sihyun10/rbtree_lab_docker/wiki/Red%E2%80%90Black-Tree)  
-* [삽입](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EC%82%BD%EC%9E%85-%EB%B0%A9%EC%8B%9D)
+* [삽입_개념](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EC%82%BD%EC%9E%85-%EB%B0%A9%EC%8B%9D)
