@@ -10,15 +10,15 @@
 이와같은 것들이 **컴파일러**에 의해 심볼로 등록되고, 어셈블러에 의해 심볼 테이블에 들어간다.  
 
 ### 링커 입장에서의 3가지 심볼 유형  
-1. 정의된 global(전역) 심볼  
+1. 정의된 global(전역) 심볼 - **Global symbols**  
  - 이 모듈 안에서 정의된다 -> 외부에서도 사용 가능
  - int main(), int buf[2]
 
-2. 외부 global(전역) 심볼  
+2. 외부 global(전역) 심볼 - **Externals**    
  - 다른 모듈에서 정의됨 -> 여기서는 참조만 함
  - extern int buf[];, extern void swap();
 
-3. local(지역) 심볼  
+3. local(지역) 심볼 - **Local symbols**  
  - static으로 선언된 함수 또는 변수
  - 다른 모듈에서는 접근 불가능하다
  - static int counter = 0;
