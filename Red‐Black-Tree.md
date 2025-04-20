@@ -9,7 +9,9 @@
 
 <br>
 
-> Red-Black Tree의 특성(속성)  
+Red-Black Tree는 다음과 같은 5가지 특성을 모두 만족해야한다.
+
+> **Red-Black Tree의 특성**(속성)  
 > 1. 모든 노드는 Red or Black 이다.
 > 2. 루트(`root`) 노드는 Black 이다.
 > 3. 모든 `nil(leaf)` 노드는 Black 이다.  
