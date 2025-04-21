@@ -84,7 +84,8 @@ int *arr2 = calloc(5, sizeof(int));
 #### realloc 함수  
 
 할당된 메모리의 크기를 변경할 수 있다.  
-`realloc(동적 할당 변수, 변경된 할당 메모리의 총 크기)` 형태이다.
+`realloc(동적 할당 변수, 변경된 할당 메모리의 총 크기)` 형태이다.   
+
 ex) int형 5칸 동적 할당된 배열을 7칸으로 변경  
 ```c
 int *arr = (int*)calloc(5, sizeof(int));
