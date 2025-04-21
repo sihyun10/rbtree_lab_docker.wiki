@@ -12,3 +12,7 @@
 
 * [Red‐Black Tree란?](https://github.com/sihyun10/rbtree_lab_docker/wiki/Red%E2%80%90Black-Tree)  
 * [삽입_개념](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EC%82%BD%EC%9E%85)
+
+## 키워드 정리  
+
+* [동적 메모리 할당](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EB%8F%99%EC%A0%81-%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%A0%EB%8B%B9-(Dynamic-Memory-Allocation))
