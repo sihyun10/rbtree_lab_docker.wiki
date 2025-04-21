@@ -4,6 +4,7 @@
 * [링커 (Linking)](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EB%A7%81%EC%BB%A4-(Linking))  
 * [목적파일 (Object Files)](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EB%AA%A9%EC%A0%81%ED%8C%8C%EC%9D%BC-(Object-Files))  
 * [심볼과 심볼 테이블 (Symbol Tables)](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EC%8B%AC%EB%B3%BC%EA%B3%BC-%EC%8B%AC%EB%B3%BC-%ED%85%8C%EC%9D%B4%EB%B8%94-(Symbols,-Symbol-Tables))  
+* [심볼 해석 (Symbol Resolution)](https://github.com/sihyun10/rbtree_lab_docker/wiki/%EC%8B%AC%EB%B3%BC-%ED%95%B4%EC%84%9D-(Symbol-Resolution))
 
 
 ## Red-Black Tree  
